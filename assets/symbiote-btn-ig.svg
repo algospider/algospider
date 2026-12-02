@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 42" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="7" y="7" width="164" height="31" rx="9" fill="#1F6FEB"/>
+  <rect x="3" y="3" width="164" height="31" rx="9" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+  <text x="85" y="22.5" class="mono" font-size="11.5" font-weight="700" fill="#F0F6FC" text-anchor="middle">@mohan.hex</text>
+</svg>

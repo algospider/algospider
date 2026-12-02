@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 122" fill="none">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="9" y="9" width="250" height="106" rx="12" fill="#1F6FEB"/>
+  <rect x="4" y="4" width="250" height="106" rx="12" fill="#161B22" stroke="#30363D" stroke-width="2.2"/>
+
+  <text x="17" y="26" class="mono" font-size="10" font-weight="700" fill="#58A6FF">react · express</text>
+  <text x="17" y="56" class="sans" font-size="20" font-weight="800" fill="#F0F6FC" letter-spacing="-0.4">quizly</text>
+  <text x="17" y="79" class="mono" font-size="11" font-weight="500" fill="#C9D1D9">pdf → ai quiz engine</text>
+  <text x="17" y="98" class="mono" font-size="9.5" font-weight="700" fill="#8B949E">github.com →</text>
+</svg>

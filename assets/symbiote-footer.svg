@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 78" fill="none">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+      @keyframes symHang {
+        0%, 100% { transform: rotate(-4deg); }
+        50% { transform: rotate(4deg); }
+      }
+      .sym-hang {
+        animation: symHang 3.8s ease-in-out infinite;
+        transform-origin: 780px 8px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sym-hang { animation: none; }
+      }
+    </style>
+  </defs>
+  <rect x="15" y="13" width="814" height="56" rx="14" fill="#1F6FEB"/>
+  <rect x="10" y="8" width="814" height="56" rx="14" fill="#161B22" stroke="#30363D" stroke-width="2.2"/>
+
+  <text x="32" y="40.5" class="mono" font-size="11.5" font-weight="600" fill="#8B949E">— m. · @wroughtline · i answer dms before issues</text>
+
+  <!-- Hanging Symbiote Mask -->
+  <g class="sym-hang">
+    <line x1="780" y1="8" x2="780" y2="28" stroke="#8B949E" stroke-width="1.6" stroke-dasharray="3 2"/>
+    <path d="M780 56 C793 56 800 47 799 36 C798 28 790 23 780 23 C770 23 762 28 761 36 C760 47 767 56 780 56 Z" fill="#0B0F17" stroke="#58A6FF" stroke-width="1.8"/>
+    <!-- Upside down angular Symbiote white eyes -->
+    <path d="M765 44 Q773 42 778 33 Q768 30 764 38 Z" fill="#FFFFFF" stroke="#04060A" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M795 44 Q787 42 782 33 Q792 30 796 38 Z" fill="#FFFFFF" stroke="#04060A" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>

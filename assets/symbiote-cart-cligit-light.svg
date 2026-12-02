@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 122" fill="none">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="9" y="9" width="250" height="106" rx="12" fill="#1F2328"/>
+  <rect x="4" y="4" width="250" height="106" rx="12" fill="#F6F8FA" stroke="#1F2328" stroke-width="2.2"/>
+
+  <text x="17" y="26" class="mono" font-size="10" font-weight="700" fill="#0969DA">go · cli</text>
+  <text x="17" y="56" class="sans" font-size="20" font-weight="800" fill="#1F2328" letter-spacing="-0.4">CLIGit</text>
+  <text x="17" y="79" class="mono" font-size="11" font-weight="500" fill="#424A53">terminal git in go</text>
+  <text x="17" y="98" class="mono" font-size="9.5" font-weight="700" fill="#57606A">github.com →</text>
+</svg>

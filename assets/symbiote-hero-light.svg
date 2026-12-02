@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 268" fill="none">
+  <defs>
+    <clipPath id="symClipLight">
+      <rect x="10" y="10" width="814" height="244" rx="16"/>
+    </clipPath>
+    <pattern id="symGridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#D0D7DE" opacity="0.8"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <rect x="16" y="16" width="814" height="244" rx="16" fill="#1F2328"/>
+  <rect x="10" y="10" width="814" height="244" rx="16" fill="#FFFFFF"/>
+
+  <g clip-path="url(#symClipLight)">
+    <rect x="10" y="10" width="814" height="244" fill="url(#symGridLight)"/>
+    <path d="M474 10 L824 10 L824 254 L438 254 Z" fill="#F6F8FA" opacity="0.92"/>
+    <g stroke="#CBD5E1" stroke-width="1.2" opacity="0.9">
+      <line x1="824" y1="10" x2="640" y2="10"/>
+      <line x1="824" y1="10" x2="665" y2="96"/>
+      <line x1="824" y1="10" x2="718" y2="164"/>
+      <line x1="824" y1="10" x2="780" y2="212"/>
+      <path d="M778 10 Q780 34 794 49 Q808 62 824 64" fill="none"/>
+      <path d="M734 10 Q740 58 766 88 Q792 114 824 118" fill="none"/>
+      <path d="M690 10 Q702 82 740 128 Q780 168 824 174" fill="none"/>
+    </g>
+    <path d="M686 68 Q750 42 824 10" stroke="#8C959F" stroke-width="1.4" stroke-dasharray="4 3" opacity="0.8"/>
+  </g>
+
+  <rect x="10" y="10" width="814" height="244" rx="16" stroke="#1F2328" stroke-width="2.6"/>
+
+  <g transform="translate(38, 46)">
+    <text x="3" y="54" class="sans" font-size="52" font-weight="900" fill="#DBEAFE" letter-spacing="-1.2">algospider</text>
+    <text x="0" y="51" class="sans" font-size="52" font-weight="900" fill="#1F2328" letter-spacing="-1.2">algospider</text>
+    <rect x="2" y="63" width="64" height="3.5" rx="1.8" fill="#0969DA"/>
+
+    <text x="2" y="94" class="sans" font-size="16" font-weight="600" fill="#1F2328">android turned into a dev machine · offline ai</text>
+    <text x="2" y="117" class="mono" font-size="12" font-weight="500" fill="#57606A">mohan · @wroughtline</text>
+
+    <g transform="translate(0, 144)">
+      <rect x="2" y="2" width="64" height="26" rx="7" fill="#1F2328"/>
+      <rect x="0" y="0" width="64" height="26" rx="7" fill="#EFF6FF" stroke="#0969DA" stroke-width="1.6"/>
+      <text x="32" y="16.8" class="mono" font-size="11" font-weight="700" fill="#0969DA" text-anchor="middle">kotlin</text>
+
+      <rect x="74" y="2" width="72" height="26" rx="7" fill="#1F2328"/>
+      <rect x="72" y="0" width="72" height="26" rx="7" fill="#F6F8FA" stroke="#1F2328" stroke-width="1.6"/>
+      <text x="108" y="16.8" class="mono" font-size="11" font-weight="600" fill="#1F2328" text-anchor="middle">compose</text>
+
+      <rect x="154" y="2" width="66" height="26" rx="7" fill="#1F2328"/>
+      <rect x="152" y="0" width="66" height="26" rx="7" fill="#F6F8FA" stroke="#1F2328" stroke-width="1.6"/>
+      <text x="185" y="16.8" class="mono" font-size="11" font-weight="600" fill="#1F2328" text-anchor="middle">python</text>
+
+      <rect x="228" y="2" width="42" height="26" rx="7" fill="#1F2328"/>
+      <rect x="226" y="0" width="42" height="26" rx="7" fill="#F6F8FA" stroke="#1F2328" stroke-width="1.6"/>
+      <text x="247" y="16.8" class="mono" font-size="11" font-weight="600" fill="#1F2328" text-anchor="middle">go</text>
+
+      <rect x="278" y="2" width="42" height="26" rx="7" fill="#1F2328"/>
+      <rect x="276" y="0" width="42" height="26" rx="7" fill="#F6F8FA" stroke="#1F2328" stroke-width="1.6"/>
+      <text x="297" y="16.8" class="mono" font-size="11" font-weight="600" fill="#1F2328" text-anchor="middle">ts</text>
+
+      <rect x="328" y="2" width="70" height="26" rx="7" fill="#1F2328"/>
+      <rect x="326" y="0" width="70" height="26" rx="7" fill="#ECFDF5" stroke="#16A34A" stroke-width="1.6"/>
+      <text x="361" y="16.8" class="mono" font-size="11" font-weight="700" fill="#15803D" text-anchor="middle">termux</text>
+    </g>
+  </g>
+
+  <ellipse cx="645" cy="128" rx="135" ry="90" fill="#DBEAFE" opacity="0.48"/>
+
+  <!-- Sleek Terminal Window (clean horizontal ledge) -->
+  <g transform="translate(502, 134)">
+    <rect x="5" y="5" width="286" height="102" rx="12" fill="#1F2328"/>
+    <rect x="0" y="0" width="286" height="102" rx="12" fill="#0D1117" stroke="#1F2328" stroke-width="2.2"/>
+    <path d="M0 12 A12 12 0 0 1 12 0 H274 A12 12 0 0 1 286 12 V26 H0 Z" fill="#161B22"/>
+    <line x1="0" y1="26" x2="286" y2="26" stroke="#30363D" stroke-width="1.4"/>
+    <circle cx="15" cy="13" r="3.5" fill="#484F58"/>
+    <circle cx="27" cy="13" r="3.5" fill="#484F58"/>
+    <circle cx="39" cy="13" r="3.5" fill="#4ADE80"/>
+    <text x="272" y="16.5" class="mono" font-size="9" font-weight="700" fill="#8B949E" text-anchor="end">~/botix</text>
+
+    <text x="16" y="48" class="mono" font-size="10.5" fill="#8B949E"><tspan fill="#4ADE80">$</tspan> ollama run qwen2.5-coder</text>
+    <text x="16" y="67" class="mono" font-size="10.5" fill="#79C0FF">build<tspan fill="#E6EDF3">: apk ready on device</tspan></text>
+    <text x="16" y="86" class="mono" font-size="10.5" font-weight="700" fill="#58A6FF">&gt; ship</text>
+    <rect x="61" y="76" width="7" height="12" rx="1.5" fill="#58A6FF">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- ICONIC CROUCHING SYMBIOTE BLACK-SUIT SPIDER-MAN PERCHED ON TERMINAL TOP EDGE -->
+  <g>
+    <path d="M652 104 Q692 84 714 108 Q720 122 706 134 L678 134 Q686 116 666 114 Z" fill="#0F172A" stroke="#090D13" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M674 134 L710 134 Q712 128 702 127 L678 128 Z" fill="#0F172A" stroke="#090D13" stroke-width="1.6"/>
+
+    <path d="M654 88 Q674 96 680 120 L674 134 L662 134 Q664 114 646 102 Z" fill="#0F172A" stroke="#090D13" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="666" y="128" width="6" height="4" rx="1" fill="#FFFFFF"/>
+
+    <path d="M614 82 Q640 70 662 84 Q664 108 652 128 Q630 134 612 122 Q604 102 614 82 Z" fill="#0F172A" stroke="#090D13" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M620 84 Q640 76 658 86" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Authentic Angular Symbiote Chest Spider Emblem -->
+    <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="634,98 637,105 634,113 631,105" fill="#FFFFFF" stroke="none"/>
+      <polyline points="632,102 624,96 622,87" stroke-width="1.5"/>
+      <polyline points="631,104 621,102 617,95" stroke-width="1.5"/>
+      <polyline points="631,107 621,111 619,120" stroke-width="1.5"/>
+      <polyline points="632,110 626,117 626,124" stroke-width="1.5"/>
+      <polyline points="636,102 644,96 646,87" stroke-width="1.5"/>
+      <polyline points="637,104 647,102 651,95" stroke-width="1.5"/>
+      <polyline points="637,107 647,111 649,120" stroke-width="1.5"/>
+      <polyline points="636,110 642,117 642,124" stroke-width="1.5"/>
+    </g>
+
+    <path d="M616 116 Q576 80 564 102 Q554 118 572 134 L596 134 Q584 114 590 106 Q602 104 624 128 Z" fill="#111827" stroke="#090D13" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M568 100 Q576 86 600 96" stroke="#60A5FA" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+    <path d="M568 134 L598 134 Q600 128 590 127 L572 128 Z" fill="#0F172A" stroke="#090D13" stroke-width="1.8"/>
+
+    <path d="M616 84 Q594 90 596 114 L608 134 L620 134 Q612 114 612 100 Q618 92 626 92 Z" fill="#111827" stroke="#090D13" stroke-width="2.2" stroke-linejoin="round"/>
+    <ellipse cx="614" cy="132" rx="7" ry="4.5" fill="#0F172A" stroke="#090D13" stroke-width="1.8"/>
+    <rect x="611.5" y="130" width="5" height="3" rx="0.8" fill="#FFFFFF"/>
+
+    <g transform="rotate(-8 624 54)">
+      <path d="M624 23 C644 23 654 36 652 54 C650 69 637 82 624 84 C611 82 598 69 596 54 C594 36 604 23 624 23 Z" fill="#0F172A" stroke="#090D13" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M608 32 Q624 25 639 32" stroke="#60A5FA" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
+      <path d="M601 47 Q612 51 620 64 Q606 69 599 57 Q598 50 601 47 Z" fill="#FFFFFF" stroke="#090D13" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M647 47 Q636 51 628 64 Q642 69 649 57 Q650 50 647 47 Z" fill="#FFFFFF" stroke="#090D13" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
