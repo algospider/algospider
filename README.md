@@ -1,68 +1,103 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-banner.svg">
-    <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-banner-light.svg" alt="algospider — android turned into a dev machine" />
+    <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-banner-light.svg" alt="algospider — cartoon dev spider turning android phones into dev machines" width="100%" />
   </picture>
 </p>
 
-> **whoami** — mohan · programming machines to do what androids were told not to · [@wroughtline](https://github.com/Wroughtline) · account is barely a year old, doesn't matter, **i ship**
+> **issue notes** — mohan · programming machines to do what androids were told not to · [@wroughtline](https://github.com/Wroughtline) · account is barely a year old, doesn't matter, **i ship**
 
 <div align="center">
-  <sub>
-    <img alt="profile views" src="https://komarev.com/ghpvc/?username=algospider&style=flat&color=58A6FF&label=loads&short_name=true" />
-    &nbsp;·&nbsp; <a href="https://github.com/algospider/algospider">source of this page</a>
-  </sub>
+  <img alt="profile views" src="https://komarev.com/ghpvc/?username=algospider&style=for-the-badge&color=2563EB&label=ISSUE+READS&labelColor=18181B" />
+  <a href="https://github.com/algospider/algospider">
+    <img alt="source of this page" src="https://img.shields.io/badge/PAGE_SOURCE-FFD43B?style=for-the-badge&logo=github&logoColor=FFD43B&label=READ&labelColor=18181B" />
+  </a>
 </div>
 
 <br>
 
-## 01 · live
+## panel 01 · on the workbench (live)
 
-| project | dispatch |
-|:--|:--|
-| [**botix**](https://github.com/algospider/Botix) | phone-native ai code editor · kotlin + compose, offline brain |
-| [**devpilot**](https://github.com/KrishnaVipul14/DevPilot) | repo health unit with [@KrishnaVipul14](https://github.com/KrishnaVipul14) · blast radius mapping, fix & verify |
-| [**git-genius**](https://github.com/Wroughtline/git-genius) | plain-english git cli · translates intent to git plumbing |
+<p align="center">
+  <a href="https://github.com/algospider/Botix">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/card-botix.svg">
+      <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/card-botix-light.svg" width="260" alt="botix (kotlin · compose) — phone-native ai code editor, offline brain, zero subscriptions" />
+    </picture>
+  </a>
+  <a href="https://github.com/KrishnaVipul14/DevPilot">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/card-devpilot.svg">
+      <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/card-devpilot-light.svg" width="260" alt="devpilot (python · ai) — repo health unit with @KrishnaVipul14, blast radius map & sandbox verify" />
+    </picture>
+  </a>
+  <a href="https://github.com/Wroughtline/git-genius">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/card-gitgenius.svg">
+      <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/card-gitgenius-light.svg" width="260" alt="git-genius (go · cli) — plain-english git assistant translating intent into real plumbing" />
+    </picture>
+  </a>
+</p>
 
-## 02 · shipped
+## panel 02 · shipped cartridges
 
-| project | dispatch |
-|:--|:--|
-| [**8gen**](https://github.com/algospider/8gen) | prompt → playable 8-bit game · local ollama, zero api keys |
-| [**CLIGit**](https://github.com/algospider/CLIGit) | fast terminal git assistant in go · zero git knowledge needed |
-| [**quizly**](https://github.com/algospider/QUIZLY) | ai quiz engine · retro ui, fallback cascade, pdf in → quiz out |
-| [**desktop-launcher**](https://github.com/algospider/Desktop-Launcher) | android desktop · bento tiles + floating draggable windows |
-| [**oorja-attendance**](https://github.com/algospider/oorja-attendance) | event attendance gate · built and shipped the same evening |
+<p align="center">
+  <a href="https://github.com/algospider/8gen">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-8gen.svg">
+      <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-8gen-light.svg" width="260" alt="8gen (python · ollama) — prompt to playable 8-bit game, local agent, zero api keys" />
+    </picture>
+  </a>
+  <a href="https://github.com/algospider/CLIGit">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-cligit.svg">
+      <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-cligit-light.svg" width="260" alt="CLIGit (go · cli) — fast terminal git helper with safe recovery flows" />
+    </picture>
+  </a>
+  <a href="https://github.com/algospider/QUIZLY">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-quizly.svg">
+      <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-quizly-light.svg" width="260" alt="quizly (react · express) — retro ai quiz engine, pdf in to quiz out with fallback chain" />
+    </picture>
+  </a>
+  <a href="https://github.com/algospider/Desktop-Launcher">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-launcher.svg">
+      <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-launcher-light.svg" width="260" alt="desktop-launcher (kotlin) — dual-mode android launcher with bento tiles and floating windows" />
+    </picture>
+  </a>
+  <a href="https://github.com/algospider/oorja-attendance">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-oorja.svg">
+      <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/cart-oorja-light.svg" width="260" alt="oorja-attendance (web · blitz) — event attendance gate built and shipped the same evening" />
+    </picture>
+  </a>
+</p>
+
+## panel 03 · how the machine is wired
 
 <details open>
-<summary><strong>03 · schematic</strong> — how the machine is wired</summary>
-
-```mermaid
-flowchart LR
-    P["the phone"]:::ph --> TX["termux<br>git · nvim · python"]:::ph
-    TX --> OL[("ollama<br>weights on the device")]:::ph
-    OL --> B["botix<br>kotlin + compose editor"]:::sh
-    TX --> G["git-genius<br>plain-english git"]:::sh
-    TX --> K["gradle<br>builds the apk on-device"]:::ph
-    B --> K --> S["two taps<br>installed, shipped"]:::sh
-    F["the fork pile"]:::in -.->|"salvaged parts"| B
-    G --> S
-
-    classDef ph fill:transparent,stroke:#58A6FF,color:#8B949E;
-    classDef sh fill:transparent,stroke:#58A6FF,color:#58A6FF,font-weight:bold;
-    classDef in fill:transparent,stroke:#6E7681,color:#6E7681;
-```
-</details>
-
-## 04 · the fork pile
-
-<details>
-<summary>🩺 <b>what's in the drawer</b></summary>
+<summary><b>comic blueprint</b> · pocket phone to shipped apk, zero cloud</summary>
 <br>
 
-acode · soraX · rikkahub · localdesktop · toolneuron · opencode-android · termux-generator · vscode
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-machine.svg">
+    <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-machine-light.svg" alt="comic wiring diagram: phone and termux into local ollama weights, botix and git-genius forge fed by the fork pile, gradle on-device build to two-tap shipped apk" width="100%" />
+  </picture>
+</p>
 
-fork → open → patch → cannibalize → botix. xed-editor taught me release CI, opencode-android taught me what not to rename on fork, vscode was simply too big to not gut.
+</details>
+
+## panel 04 · the fork pile
+
+<details>
+<summary><b>open the salvage crate</b> · what gets torn apart for parts</summary>
+<br>
+
+`acode` · `soraX` · `rikkahub` · `localdesktop` · `toolneuron` · `opencode-android` · `termux-generator` · `vscode`
+
+fork → tear open → patch → cannibalize → **botix**. `xed-editor` taught me release CI, `opencode-android` taught me what not to rename on fork, and `vscode` was simply too big not to gut.
 
 <br>
 </details>
@@ -71,50 +106,41 @@ fork → open → patch → cannibalize → botix. xed-editor taught me release 
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white&labelColor=0D1117">
-    <img src="https://img.shields.io/badge/kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=161B22">
+    <img src="https://img.shields.io/badge/kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=18181B" alt="kotlin" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white&labelColor=0D1117">
-    <img src="https://img.shields.io/badge/compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/compose-2563EB?style=for-the-badge&logo=jetpackcompose&logoColor=white&labelColor=161B22">
+    <img src="https://img.shields.io/badge/compose-2563EB?style=for-the-badge&logo=jetpackcompose&logoColor=white&labelColor=18181B" alt="jetpack compose" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0D1117">
-    <img src="https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/python-FFD43B?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=161B22">
+    <img src="https://img.shields.io/badge/python-FFD43B?style=for-the-badge&logo=python&logoColor=FFD43B&labelColor=18181B" alt="python" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/go-00ADD8?style=flat-square&logo=go&logoColor=white&labelColor=0D1117">
-    <img src="https://img.shields.io/badge/go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=161B22">
+    <img src="https://img.shields.io/badge/go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=18181B" alt="go" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/typescript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=0D1117">
-    <img src="https://img.shields.io/badge/typescript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/typescript-FF5E5B?style=for-the-badge&logo=typescript&logoColor=white&labelColor=161B22">
+    <img src="https://img.shields.io/badge/typescript-FF5E5B?style=for-the-badge&logo=typescript&logoColor=white&labelColor=18181B" alt="typescript" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/termux-000000?style=flat-square&logo=linux&logoColor=white&labelColor=0D1117">
-    <img src="https://img.shields.io/badge/termux-000000?style=flat-square&logo=linux&logoColor=white" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/termux-22C55E?style=for-the-badge&logo=linux&logoColor=white&labelColor=161B22">
+    <img src="https://img.shields.io/badge/termux-22C55E?style=for-the-badge&logo=linux&logoColor=white&labelColor=18181B" alt="termux" />
   </picture>
 </div>
 
-## 05 · telemetry
+## panel 05 · telemetry & snake
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=algospider&show_icons=true&hide_title=true&hide_border=false&border_color=30363D&bg_color=0D1117&text_color=8B949E&icon_color=58A6FF&title_color=58A6FF&count_private=true&include_all_commits=true&rank_icon=percentile">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api?username=algospider&show_icons=true&hide_title=true&hide_border=false&border_color=D0D7DE&bg_color=FFFFFF&text_color=586069&icon_color=1F6FEB&title_color=1F6FEB&count_private=true&include_all_commits=true&rank_icon=percentile" width="49%" alt="github stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api?username=algospider&show_icons=true&hide_title=false&custom_title=algo+stats&hide_border=false&border_color=38BDF8&border_radius=12&bg_color=161B22&text_color=E2E8F0&icon_color=4ADE80&title_color=FFD43B&count_private=true&include_all_commits=true&rank_icon=percentile&disable_animations=true">
+    <img src="https://github-readme-stats-one-bice.vercel.app/api?username=algospider&show_icons=true&hide_title=false&custom_title=algo+stats&hide_border=false&border_color=18181B&border_radius=12&bg_color=FFFDF5&text_color=18181B&icon_color=FF5E5B&title_color=1D4ED8&count_private=true&include_all_commits=true&rank_icon=percentile&disable_animations=true" width="49%" alt="github stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=algospider&theme=github-dark-blue&hide_border=true&border_radius=8&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=58A6FF&sideNums=8B949E&currStreakLabel=8B949E&sideLabels=8B949E&dates=484F58">
-    <img src="https://streak-stats.demolab.com?user=algospider&theme=github-light&hide_border=true&border_radius=8&background=FFFFFF&stroke=D0D7DE&ring=1F6FEB&fire=1F6FEB&currStreakNum=1F6FEB&sideNums=586069&currStreakLabel=586069&sideLabels=586069&dates=6E7681" width="49%" alt="streak stats" />
-  </picture>
-  <br><br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=algospider&layout=compact&hide_border=true&bg_color=0D1117&text_color=58A6FF&title_color=58A6FF&langs_count=8&count_private=true&hide_title=true">
-    <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=algospider&layout=compact&hide_border=true&bg_color=FFFFFF&text_color=1F6FEB&title_color=1F6FEB&langs_count=8&count_private=true&hide_title=true" width="49%" alt="top langs" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://activity-graph.vercel.app/graph?username=algospider&bg_color=0D1117&color=58A6FF&line=58A6FF&point=58A6FF&area=true&area_color=58A6FF&hide_border=true&radius=8">
-    <img src="https://activity-graph.vercel.app/graph?username=algospider&bg_color=FFFFFF&color=1F6FEB&line=1F6FEB&point=1F6FEB&area=true&area_color=1F6FEB&hide_border=true&radius=8" width="49%" alt="activity graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=algospider&hide_border=false&border_radius=12&background=161B22&border=38BDF8&stroke=30363D&ring=FFD43B&fire=FF6B6B&currStreakNum=4ADE80&sideNums=F8FAFC&currStreakLabel=FFD43B&sideLabels=CBD5E1&dates=CBD5E1&disable_animations=true">
+    <img src="https://streak-stats.demolab.com?user=algospider&hide_border=false&border_radius=12&background=FFFDF5&border=18181B&stroke=D4D4D8&ring=2563EB&fire=FF5E5B&currStreakNum=18181B&sideNums=18181B&currStreakLabel=1D4ED8&sideLabels=3F3F46&dates=475569&disable_animations=true" width="49%" alt="streak stats" />
   </picture>
 </div>
 
@@ -125,7 +151,7 @@ fork → open → patch → cannibalize → botix. xed-editor taught me release 
   </picture>
 </p>
 
-## 06 · trace
+## panel 06 · live trace
 
 ```console
 $ tail -f ~/algospider.activity
@@ -140,9 +166,9 @@ $ tail -f ~/algospider.activity
 <!--END_SECTION:activity-->
 
 <details>
-<summary><b>how this updates</b></summary>
+<summary><b>how this log updates</b></summary>
 
-a workflow queries the github events api every few hours and commits the diff here — the section above is data, not memory.
+a github action queries the events api every 6 hours and commits the diff straight here — the feed above is live data, not memory.
 
 </details>
 
@@ -151,30 +177,33 @@ a workflow queries the github events api every few hours and commits the diff he
 <p align="center">
   <a href="mailto:mohanrajauria@gmail.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/email-mohanrajauria%40gmail.com-EA4335?style=flat-square&logo=gmail&labelColor=0D1117">
-      <img src="https://img.shields.io/badge/email-mohanrajauria%40gmail.com-EA4335?style=flat-square&logo=gmail&labelColor=FFFFFF" alt="email" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/mohanrajauria%40gmail.com-FF5E5B?style=for-the-badge&logo=gmail&logoColor=white&label=EMAIL&labelColor=161B22">
+      <img src="https://img.shields.io/badge/mohanrajauria%40gmail.com-FF5E5B?style=for-the-badge&logo=gmail&logoColor=white&label=EMAIL&labelColor=18181B" alt="email" />
     </picture>
   </a>
   <a href="https://github.com/Wroughtline">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/org-wroughtline-58A6FF?style=flat-square&logo=github&labelColor=0D1117">
-      <img src="https://img.shields.io/badge/org-wroughtline-58A6FF?style=flat-square&logo=github&labelColor=FFFFFF" alt="wroughtline" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/wroughtline-2563EB?style=for-the-badge&logo=github&logoColor=white&label=ORG&labelColor=161B22">
+      <img src="https://img.shields.io/badge/wroughtline-2563EB?style=for-the-badge&logo=github&logoColor=white&label=ORG&labelColor=18181B" alt="wroughtline" />
     </picture>
   </a>
   <a href="https://github.com/algospider/Botix">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/botix-star_if_it_compiles-8B949E?style=flat-square&logo=github&labelColor=0D1117">
-      <img src="https://img.shields.io/badge/botix-star_if_it_compiles-8B949E?style=flat-square&logo=github&labelColor=FFFFFF" alt="botix" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/star_if_it_compiles-FFD43B?style=for-the-badge&logo=github&logoColor=FFD43B&label=BOTIX&labelColor=161B22">
+      <img src="https://img.shields.io/badge/star_if_it_compiles-FFD43B?style=for-the-badge&logo=github&logoColor=FFD43B&label=BOTIX&labelColor=18181B" alt="botix" />
     </picture>
   </a>
   <a href="https://instagram.com/mohan.hex">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/instagram-mohan.hex-E4405F?style=flat-square&logo=instagram&labelColor=0D1117">
-      <img src="https://img.shields.io/badge/instagram-mohan.hex-E4405F?style=flat-square&logo=instagram&labelColor=FFFFFF" alt="instagram" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/mohan.hex-E4405F?style=for-the-badge&logo=instagram&logoColor=white&label=IG&labelColor=161B22">
+      <img src="https://img.shields.io/badge/mohan.hex-E4405F?style=for-the-badge&logo=instagram&logoColor=white&label=IG&labelColor=18181B" alt="instagram" />
     </picture>
   </a>
 </p>
 
-<p align="center"><sub>
-  — m. · i answer dms before issues · nov 2026, edition 3
-</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-footer.svg">
+    <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-footer-light.svg" alt="to be continued — i answer dms before issues — m., dec 2026, edition 4" width="100%" />
+  </picture>
+</p>
