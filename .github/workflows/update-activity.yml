@@ -1,11 +1,8 @@
 name: Update README activity
+# Paused schedule so bot commits don't fail or overwrite the full-SVG README.
 on:
-  schedule:
-    - cron: '0 */6 * * *'
   workflow_dispatch:
 
-# 2026-11-04: re-armed schedule after github's idle-cron disable + explicitly
-# granted contents:write so the activity commit can't be rejected.
 permissions:
   contents: write
 

@@ -1,11 +1,8 @@
 name: snake
 
+# Disabled automatic triggers after removing the snake widget from README.md;
+# manual workflow_dispatch remains available if re-enabled later.
 on:
-  push:
-    branches: [main]
-    paths: ["README.md"]
-  schedule:
-    - cron: "30 18 * * *"
   workflow_dispatch:
 
 permissions:
@@ -25,8 +22,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=FFD43B&color_dots=#161B22,#1E3A8A,#2563EB,#38BDF8,#4ADE80
-            dist/github-contribution-grid-snake-light.svg?color_snake=FF5E5B&color_dots=#F4F1EA,#BFDBFE,#60A5FA,#2563EB,#22C55E
+            dist/github-contribution-grid-snake.svg?color_snake=EF4444&color_dots=#161B22,#1E3A8A,#2563EB,#38BDF8,#FFD43B
+            dist/github-contribution-grid-snake-light.svg?color_snake=E11D48&color_dots=#F4F1EA,#BFDBFE,#60A5FA,#2563EB,#FFD43B
 
       - name: publish to output branch
         uses: crazy-max/ghaction-github-pages@v4

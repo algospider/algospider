@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 150" fill="none">
+  <defs>
+    <clipPath id="cClip_gitgenius_light">
+      <rect x="4" y="4" width="250" height="132" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: "Trebuchet MS", "Arial Rounded MT Bold", "Segoe UI", ui-rounded, system-ui, sans-serif; }
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="10" y="10" width="250" height="132" rx="16" fill="#18181B"/>
+  <rect x="4" y="4" width="250" height="132" rx="16" fill="#FFFDF5"/>
+  <g clip-path="url(#cClip_gitgenius_light)" stroke="#2563EB" stroke-width="1" opacity="0.16">
+    <line x1="254" y1="136" x2="205" y2="108"/>
+    <line x1="254" y1="136" x2="225" y2="88"/>
+    <path d="M214 136 Q220 118 234 108 Q244 102 254 102" fill="none"/>
+  </g>
+  <rect x="4" y="4" width="250" height="132" rx="16" stroke="#18181B" stroke-width="2.8"/>
+
+  <rect x="16" y="16" width="52" height="20" rx="6" fill="#090D13" stroke="#EF4444" stroke-width="1.6"/>
+  <circle cx="26" cy="26" r="3.4" fill="#4ADE80">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite"/>
+  </circle>
+  <text x="34" y="29.5" class="mono" font-size="9.5" font-weight="900" fill="#F8FAFC">LIVE</text>
+
+  <rect x="74" y="16" width="122" height="20" rx="6" fill="#2563EB" stroke="#18181B" stroke-width="1.6"/>
+  <text x="135" y="29.5" class="mono" font-size="9" font-weight="900" fill="#FFFFFF" text-anchor="middle">GO · CLI</text>
+
+  
+          <g transform="translate(209, 15)">
+            <rect x="2" y="2" width="35" height="35" rx="9" fill="#18181B"/>
+            <rect x="0" y="0" width="35" height="35" rx="9" fill="#090D13" stroke="#18181B" stroke-width="2"/>
+            <line x1="12" y1="9" x2="12" y2="26" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M12 21 Q12 15 23 14" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <circle cx="12" cy="10" r="3.4" fill="#4ADE80"/>
+            <circle cx="12" cy="25" r="3.4" fill="#38BDF8"/>
+            <circle cx="23" cy="14" r="3.6" fill="#FFD43B">
+              <animate attributeName="r" values="3;4.6;3" dur="2s" repeatCount="indefinite"/>
+            </circle>
+          </g>
+        
+
+  <text x="17" y="72" class="sans" font-size="24" font-weight="900" fill="#18181B" letter-spacing="-0.4">git-genius</text>
+  <path d="M17 79 H161" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round"/>
+
+  <text x="17" y="99" class="mono" font-size="11.2" font-weight="700" fill="#27272A">plain-english git cli</text>
+
+  <rect x="17" y="110" width="94" height="17" rx="5" fill="#EF4444" stroke="#18181B" stroke-width="1.2"/>
+  <text x="64" y="121.5" class="mono" font-size="8.8" font-weight="900" fill="#FFFFFF" text-anchor="middle">OPEN REPO →</text>
+</svg>
