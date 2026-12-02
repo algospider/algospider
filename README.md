@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-banner.svg">
-    <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-banner-light.svg" alt="algospider — cartoon dev spider turning android phones into dev machines" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-hero.svg">
+    <img src="https://raw.githubusercontent.com/algospider/algospider/main/assets/algospider-hero-light.svg" alt="algospider — cartoon dev spider turning android phones into dev machines" width="100%" />
   </picture>
 </p>
 
